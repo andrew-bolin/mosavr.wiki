@@ -2,4 +2,4 @@ Welcome to the mosavr wiki!
 
 [[I2C Commands on Pi]]
 
-[[ID/Control Specification]]
+[[Module ID/Control Specification]]
