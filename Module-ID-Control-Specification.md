@@ -2,10 +2,16 @@ I'm using [PCA9500](http://www.nxp.com/documents/data_sheet/PCA9500.pdf) chips f
 
 # Identification
 
-Address: 0x50 + <module number>
+Address: 0x50 + module number
+
+Note: Write enable signal on chip.
 
 
 # Control
 
-Address: 0x20 + <module number>
+Address: 0x20 + module number
 
+| Bit | Function |
+| --- | -------- |
+| 0   | Module Enable |
+| etc | TBA |
