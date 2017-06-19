@@ -21,7 +21,7 @@
     s (SMBus block data)  
     Append p for SMBus PEC  
 
-e.g. `i2cset 1 0x20 0 0xfa` Writes 0xFA to module 0 (_EEPROM or I/O?_)
+e.g. `i2cset 1 0x20 0 0xfa` Writes 0xFA to module 0's I/O expander
 
 # Read: i2cget
 
